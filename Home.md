@@ -1,4 +1,4 @@
-Welcome to the DevTools4 wiki!
+# WIP
 
 # Team and Title
 Team members:
@@ -15,6 +15,3 @@ Team members:
 # Gameplay
 
 # Assets
-
-# WIP
-* Code is unfinished
