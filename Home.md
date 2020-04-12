@@ -14,4 +14,7 @@ Team members:
 
 # Gameplay
 
-# Assets:
+# Assets
+
+# WIP
+* Code is unfinished
