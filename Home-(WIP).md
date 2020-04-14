@@ -8,7 +8,7 @@ Team members:
 Title: Snake
 
 # Overview 
-The game is where the user would control a snake, there would be obstacles and food on the screen. The goal of the game is for the snake to eat as many food as possible. The food would spawn randomly in any position in the screen. Every time a food is eaten, another obstacle would spawn randomly on the screen. The game ends when the snake runs into obstacles or other parts of the snake's body, this will end the game and show how many points has the user collected in the game. 
+This game is where the user would take control of a snake on a command line console. The goal of the game is for the snake to eat as much food as possible to add to their score. The challenge of the game is the obstacles that would spawn at the start of the game, and for every subsequent food consumed. The food would spawn randomly in any position in the screen that does not have an obstacle. Every time a food is eaten, their score is added and another food is spawned. If the food was not eaten in the given time, their score is deducted and the food spawns somewhere else. The game ends when the snake runs into obstacles or other parts of the snake's body, this will end the game and show how many points has the user collected in the game. 
 
 #Unresolved Issues 
 1. Score is not displayed 
