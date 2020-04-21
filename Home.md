@@ -19,3 +19,13 @@ This game is where the user would take control of a snake on a command line cons
 
 # Changes Done
 * Added comments to the code for basic idea of flow
+* Wrote some codes to pause the screen and only exit after the player presses the Enter key
+* Re-positioned the "game over" text at the center of the screen
+* The food relocation made slower
+* Randomized location of initial obstacles
+* Add some background music
+* Reduced the length of snake to 3 units of *
+* Displayed the score of the user at the start of the program
+* Updates of the score
+* Set winning requirement and implement it
+* Record the scores of the user and other details in a plain text file.
