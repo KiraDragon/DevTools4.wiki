@@ -25,3 +25,11 @@ This game is where the user would take control of a snake on a command line cons
 * Updates of the score
 * Set winning requirement and implement it
 * Record the scores of the user and other details in a plain text file.
+
+# Planned features to be added to game
+* Three Lives
+* Add different kinds of food with different number of points
+* Display a timer
+* Have different levels
+* Display scores in a board 
+* Help page 
